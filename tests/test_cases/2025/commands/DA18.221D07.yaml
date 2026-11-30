@@ -1,0 +1,17 @@
+command_id: DA18.221D07
+test_cases:
+- expected_values:
+    FASTBACK_AT_OUTPUT_RPM: 0
+  response: 18DAF11804621D0700
+- expected_values:
+    FASTBACK_AT_OUTPUT_RPM: 275
+  response: 18DAF11804621D070B
+- expected_values:
+    FASTBACK_AT_OUTPUT_RPM: 550
+  response: 18DAF11804621D0716
+- expected_values:
+    FASTBACK_AT_OUTPUT_RPM: 1725
+  response: 18DAF11804621D0745
+- expected_values:
+    FASTBACK_AT_OUTPUT_RPM: 2250
+  response: 18DAF11804621D075A

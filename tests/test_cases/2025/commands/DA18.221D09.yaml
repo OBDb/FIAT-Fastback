@@ -1,0 +1,20 @@
+command_id: DA18.221D09
+test_cases:
+- expected_values:
+    FASTBACK_ATF_T: 44
+  response: 18DAF11804621D095E
+- expected_values:
+    FASTBACK_ATF_T: 45
+  response: 18DAF11804621D095F
+- expected_values:
+    FASTBACK_ATF_T: 47
+  response: 18DAF11804621D0961
+- expected_values:
+    FASTBACK_ATF_T: 49
+  response: 18DAF11804621D0963
+- expected_values:
+    FASTBACK_ATF_T: 51
+  response: 18DAF11804621D0965
+- expected_values:
+    FASTBACK_ATF_T: 52
+  response: 18DAF11804621D0966
