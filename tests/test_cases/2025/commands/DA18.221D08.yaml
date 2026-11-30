@@ -1,0 +1,23 @@
+command_id: DA18.221D08
+test_cases:
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 675
+  response: 18DAF11804621D081B
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 750
+  response: 18DAF11804621D081E
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 925
+  response: 18DAF11804621D0825
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 950
+  response: 18DAF11804621D0826
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 1475
+  response: 18DAF11804621D083B
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 1525
+  response: 18DAF11804621D083D
+- expected_values:
+    FASTBACK_AT_INPUT_RPM: 1750
+  response: 18DAF11804621D0846
